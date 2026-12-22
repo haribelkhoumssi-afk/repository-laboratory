@@ -99,6 +99,35 @@ footer{text-align:center;padding:30px;border-top:1px solid #554629;color:#aaa}
 
 <footer>
 © 2026 Dendrochronology Laboratory
+
+<section id="assessment">
+<h2 data-en="Request a Free Assessment" data-pl="Poproś o bezpłatną ocenę">Request a Free Assessment</h2>
+
+<form action="https://formsubmit.co/YOUR_EMAIL" method="POST">
+<input type="hidden" name="_subject" value="New Laboratory Assessment Request">
+<input type="hidden" name="_captcha" value="true">
+
+<p><label data-en="Full Name" data-pl="Imię i nazwisko">Full Name</label></p>
+<input type="text" name="name" required placeholder="Your name" style="width:100%;padding:12px;">
+
+<p><label>Email</label></p>
+<input type="email" name="email" required placeholder="Your email" style="width:100%;padding:12px;">
+
+<p><label data-en="Type of Material" data-pl="Rodzaj materiału">Type of Material</label></p>
+<select name="material" style="width:100%;padding:12px;">
+<option>Archaeological wood</option>
+<option>Historic building wood</option>
+<option>Wooden painting panel</option>
+<option>Charcoal / burned remains</option>
+<option>Other</option>
+</select>
+
+<p><label data-en="Describe your project" data-pl="Opisz swój projekt">Describe your project</label></p>
+<textarea name="message" required rows="5" style="width:100%;padding:12px;"></textarea>
+
+<p><button type="submit" data-en="Send Request" data-pl="Wyślij zapytanie">Send Request</button></p>
+</form>
+</section>
 </footer>
 
 <script>
