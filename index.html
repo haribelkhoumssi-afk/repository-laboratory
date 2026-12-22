@@ -1,151 +1,94 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dendrochronology Laboratory</title>
-
 <style>
-body {
-    margin: 0;
-    background: #101010;
-    color: #eeeeee;
-    font-family: Arial, sans-serif;
-}
-
-header {
-    background: #080808;
-    padding: 25px;
-    text-align: center;
-    border-bottom: 2px solid #c9a54c;
-}
-
-h1, h2, h3 {
-    color: #d4af37;
-}
-
-nav {
-    padding: 15px;
-    background: #191919;
-    text-align: center;
-}
-
-nav a {
-    color: #d4af37;
-    margin: 10px;
-    text-decoration: none;
-}
-
-section {
-    padding: 40px 20px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-.hero {
-    text-align: center;
-    padding: 80px 20px;
-    background: linear-gradient(#111, #29231a);
-}
-
-.card {
-    background: #1c1c1c;
-    padding: 20px;
-    margin: 15px 0;
-    border-left: 3px solid #d4af37;
-    border-radius: 8px;
-}
-
-footer {
-    background: #080808;
-    padding: 25px;
-    text-align: center;
-    color: #d4af37;
-}
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:#eee;font-family:Arial,sans-serif;line-height:1.7}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #a88942}
+.logo{color:#d6b45c;font-size:21px;font-weight:bold}
+nav a{color:#eee;text-decoration:none;margin:0 9px;font-size:14px}
+button{background:#c5a34d;color:#111;border:0;padding:10px 16px;cursor:pointer;font-weight:bold;border-radius:4px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#171717,#292216)}
+.hero h1{font-size:clamp(32px,5vw,54px);color:#d6b45c}
+.hero p{max-width:750px;margin:20px auto;color:#ddd}
+section{padding:65px 9%;max-width:1200px;margin:auto}
+h2{color:#d6b45c;font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1d1d1d;border:1px solid #554629;padding:23px;border-radius:7px}
+.card h3{color:#d6b45c}
+a.gold{display:inline-block;color:#111;background:#d6b45c;padding:12px 22px;text-decoration:none;margin-top:15px;border-radius:4px}
+footer{text-align:center;padding:30px;border-top:1px solid #554629;color:#aaa}
+@media(max-width:700px){header{flex-wrap:wrap;gap:15px}nav{width:100%}nav a{display:inline-block;margin:5px}}
 </style>
 </head>
-
 <body>
 
 <header>
-<h1>Dendrochronology Laboratory</h1>
-<p>Scientific Research & Heritage Conservation</p>
+<div class="logo">✦ DENDROCHRONOLOGY LABORATORY</div>
+<nav>
+<a href="#about" data-en="About" data-pl="O laboratorium">About</a>
+<a href="#services" data-en="Services" data-pl="Usługi">Services</a>
+<a href="#experience" data-en="Experience" data-pl="Doświadczenie">Experience</a>
+<a href="#contact" data-en="Contact" data-pl="Kontakt">Contact</a>
+</nav>
+<button onclick="toggleLanguage()" id="languageButton">PL</button>
 </header>
 
-<nav>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#experience">Experience</a>
-<a href="#publications">Publications</a>
-<a href="#contact">Contact</a>
-</nav>
-
 <div class="hero">
-<h1>Discover the History Hidden in Wood</h1>
-<p>Advanced dendrochronological research for archaeology, art and heritage.</p>
+<h1 data-en="The Science of Dating Wood" data-pl="Nauka datowania drewna">The Science of Dating Wood</h1>
+<p data-en="Scientific dendrochronological research for archaeology, architecture, museums and cultural heritage." data-pl="Badania dendrochronologiczne dla archeologii, architektury, muzeów i ochrony dziedzictwa kulturowego.">Scientific dendrochronological research for archaeology, architecture, museums and cultural heritage.</p>
+<a class="gold" href="#contact" data-en="Request a Free Assessment" data-pl="Poproś o bezpłatną wstępną ocenę">Request a Free Assessment</a>
 </div>
 
 <section id="about">
-<h2>About the Laboratory</h2>
-<p>
-Specialist scientific research for museums, archaeologists,
-architects, conservators and research institutions.
-</p>
+<h2 data-en="About the Laboratory" data-pl="O laboratorium">About the Laboratory</h2>
+<p data-en="Dendrochronology Laboratory provides specialist scientific analysis of historical and archaeological wood. We collaborate with archaeologists, architects, museums, heritage conservators, art historians and private owners of historic properties." data-pl="Laboratorium Dendrochronologiczne prowadzi specjalistyczne badania naukowe drewna zabytkowego i archeologicznego. Współpracujemy z archeologami, architektami, muzeami, konserwatorami zabytków, historykami sztuki oraz prywatnymi właścicielami obiektów zabytkowych.">Dendrochronology Laboratory provides specialist scientific analysis of historical and archaeological wood. We collaborate with archaeologists, architects, museums, heritage conservators, art historians and private owners of historic properties.</p>
 </section>
 
 <section id="services">
-<h2>Research Services</h2>
-
-<div class="card">
-<h3>Dendrochronological Dating</h3>
-<p>Dating archaeological wood, historic structures and wooden panels.</p>
-</div>
-
-<div class="card">
-<h3>Dendroprovenance</h3>
-<p>Identification of the geographical origin of timber.</p>
-</div>
-
-<div class="card">
-<h3>Art Authentication</h3>
-<p>Scientific examination of wooden painting supports.</p>
-</div>
-
-<div class="card">
-<h3>Charcoal Research</h3>
-<p>Charcoal chronologies and dating of burned archaeological remains.</p>
-</div>
-
-<div class="card">
-<h3>Field Sampling</h3>
-<p>Specialist sampling across Europe and Türkiye, including challenging terrain.</p>
+<h2 data-en="Our Services" data-pl="Nasze usługi">Our Services</h2>
+<div class="cards">
+<div class="card"><h3 data-en="Dendrochronological Dating" data-pl="Datowanie dendrochronologiczne">Dendrochronological Dating</h3><p data-en="Dating archaeological wood and historical wooden structures." data-pl="Datowanie drewna archeologicznego i historycznych konstrukcji drewnianych.">Dating archaeological wood and historical wooden structures.</p></div>
+<div class="card"><h3 data-en="Wood Species Identification" data-pl="Identyfikacja gatunków drewna">Wood Species Identification</h3><p data-en="Scientific identification of wood species in historical objects." data-pl="Naukowa identyfikacja gatunków drewna w obiektach zabytkowych.">Scientific identification of wood species in historical objects.</p></div>
+<div class="card"><h3 data-en="Dendroprovenance" data-pl="Dendroproweniencja">Dendroprovenance</h3><p data-en="Research into the geographical origin of historical timber." data-pl="Badania geograficznego pochodzenia historycznego drewna.">Research into the geographical origin of historical timber.</p></div>
+<div class="card"><h3 data-en="Painting Panel Analysis" data-pl="Badania podobrazi drewnianych">Painting Panel Analysis</h3><p data-en="Examination of wooden supports used in historical paintings." data-pl="Badania drewnianych podobrazi wykorzystywanych w malarstwie historycznym.">Examination of wooden supports used in historical paintings.</p></div>
+<div class="card"><h3 data-en="Charcoal Research" data-pl="Badania węgla drzewnego">Charcoal Research</h3><p data-en="Charcoal chronology and dating of burned archaeological remains." data-pl="Chronologie węgla drzewnego i datowanie zwęglonych pozostałości archeologicznych.">Charcoal chronology and dating of burned archaeological remains.</p></div>
 </div>
 </section>
 
 <section id="experience">
-<h2>International Experience</h2>
-<div class="card">
-<h3>65+ Specialist Reports</h3>
-<p>Poland · France · Germany · Romania · Türkiye</p>
+<h2 data-en="International Experience" data-pl="Doświadczenie międzynarodowe">International Experience</h2>
+<div class="cards">
+<div class="card"><h3>65+</h3><p data-en="Specialist scientific reports" data-pl="Specjalistycznych ekspertyz naukowych">Specialist scientific reports</p></div>
+<div class="card"><h3>Europe & Turkey</h3><p data-en="Experience in Poland, France, Germany, Romania and Turkey." data-pl="Doświadczenie w Polsce, Francji, Niemczech, Rumunii i Turcji.">Experience in Poland, France, Germany, Romania and Turkey.</p></div>
+<div class="card"><h3 data-en="Field Research" data-pl="Badania terenowe">Field Research</h3><p data-en="Sampling in challenging environments, including mountains, forests and caves." data-pl="Pobieranie próbek w trudnych warunkach, między innymi w górach, lasach i jaskiniach.">Sampling in challenging environments, including mountains, forests and caves.</p></div>
 </div>
 </section>
 
-<section id="publications">
-<h2>Scientific Publications</h2>
-<p>Research publications and selected projects will be listed here.</p>
-</section>
-
 <section id="contact">
-<h2>Collaboration & Contact</h2>
-<p>
-Open to commercial and scientific collaboration.
-Free preliminary assessment of described materials.
-</p>
+<h2 data-en="Collaboration & Contact" data-pl="Współpraca i kontakt">Collaboration & Contact</h2>
+<p data-en="Do you have archaeological wood or a historical wooden object that requires analysis? Contact the laboratory for a free preliminary assessment. Pricing depends on the number and type of samples." data-pl="Posiadasz drewno archeologiczne lub zabytkowy obiekt drewniany wymagający analizy? Skontaktuj się z laboratorium, aby uzyskać bezpłatną wstępną ocenę. Cena zależy od liczby i rodzaju próbek.">Do you have archaeological wood or a historical wooden object that requires analysis? Contact the laboratory for a free preliminary assessment. Pricing depends on the number and type of samples.</p>
+<p>Email: <span data-en="Contact details will be added soon." data-pl="Dane kontaktowe zostaną dodane wkrótce.">Contact details will be added soon.</span></p>
 </section>
 
 <footer>
-Dendrochronology Laboratory
+© 2026 Dendrochronology Laboratory
 </footer>
 
+<script>
+let language="en";
+function toggleLanguage(){
+language=language==="en"?"pl":"en";
+document.documentElement.lang=language;
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+language);
+});
+document.getElementById("languageButton").textContent=language==="en"?"PL":"EN";
+}
+</script>
 </body>
 </html>
